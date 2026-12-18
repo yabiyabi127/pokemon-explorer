@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: pokemon-explorer-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: pokemon_explorer
+      POSTGRES_USER: pokemon_explorer
+      POSTGRES_PASSWORD: pokemon_explorer
+    ports:
+      - "5433:5432"
+    volumes:
+      - pokemon_explorer_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pokemon_explorer -d pokemon_explorer"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pokemon_explorer_data:

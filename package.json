@@ -1,0 +1,48 @@
+{
+  "name": "pokemon-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=24.0.0",
+    "pnpm": ">=12.21.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:shell": "pnpm --filter @pokemon-explorer/shell dev",
+    "dev:pokemon": "pnpm --filter @pokemon-explorer/pokemon dev",
+    "dev:berries": "pnpm --filter @pokemon-explorer/berries dev",
+    "build": "turbo run build",
+    "start:shell": "pnpm --filter @pokemon-explorer/shell start",
+    "start:pokemon": "pnpm --filter @pokemon-explorer/pokemon start",
+    "start:berries": "pnpm --filter @pokemon-explorer/berries start",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck && tsc --noEmit -p tsconfig.tools.json",
+    "test": "turbo run test",
+    "test:e2e": "playwright test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose down",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:reset": "docker compose down -v && docker compose up -d postgres && pnpm db:migrate"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.3",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "16.5.2",
+    "dotenv": "^16.4.7",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "postgres": "^3.4.7",
+    "tsx": "^4.20.6",
+    "turbo": "^2.6.3",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "type": "module"
+}

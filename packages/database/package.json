@@ -1,0 +1,13 @@
+{
+  "name": "@pokemon-explorer/database",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": {
+    "@pokemon-explorer/contracts": "workspace:*",
+    "postgres": "^3.4.7",
+    "server-only": "^0.0.1"
+  },
+  "scripts": { "lint": "eslint src", "typecheck": "tsc --noEmit" }
+}

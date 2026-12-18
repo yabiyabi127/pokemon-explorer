@@ -1,0 +1,31 @@
+{
+  "name": "@pokemon-explorer/pokemon",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "start": "next start --port 3001",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@pokemon-explorer/ui": "workspace:*",
+    "@pokemon-explorer/contracts": "workspace:*",
+    "@pokemon-explorer/database": "workspace:*",
+    "@pokemon-explorer/domain": "workspace:*",
+    "@pokemon-explorer/pokeapi": "workspace:*",
+    "next": "16.5.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "@pokemon-explorer/api-client": "workspace:*",
+    "@tanstack/react-query": "^5.90.12"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "vitest": "^3.2.4"
+  }
+}
