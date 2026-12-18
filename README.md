@@ -1,6 +1,7 @@
 # Pokémon Explorer
 <img width="1920" height="990" alt="{3CADF0D3-50A2-4CBC-958C-6E69E2CB1312}" src="https://github.com/user-attachments/assets/9da06fb7-7459-4657-a122-26b748bb6103" />
-![Uploading {729D6408-FB7D-497F-8E1B-5ACE8088BDA8}.png…]()
+<img width="1919" height="987" alt="{744D6568-86D3-497D-B81B-89599CF3BA82}" src="https://github.com/user-attachments/assets/e03bc3f4-a022-4f05-a830-5eabc1c3b330" />
+
 
 
 
